@@ -1,0 +1,29 @@
+Technology	
+BlockchainCryptocurrency tumblerCryptocurrency exchangeCryptocurrency walletCryptographic hash functionDistributed ledgerForkLightning NetworkMetaMaskSmart contract
+Consensus mechanisms	
+Proof of authorityProof of personhoodProof of spaceProof of stakeProof of work
+Proof of work currencies	
+SHA-256-based	
+BitcoinBitcoin CashCounterpartyLBRYMazaCoinNamecoinPeercoinTitcoin
+Ethash-based	
+EthereumEthereum Classic
+Scrypt-based	
+AuroracoinBitconnectBitcoin GoldCoinyeDogecoinLitecoin
+Equihash-based	
+Zcash
+CryptoNote-based	
+Monero
+X11-based	
+DashPetro
+Other	
+AmbaCoinFiroIOTAPrimecoinVergeVertcoin
+Proof of stake currencies	
+CardanoEOS.IOGridcoinNxtPeercoinPolkadotSteemTezosTRON
+ERC-20 tokens	
+AugurAventusBancorBasic Attention TokenINXKinKodakCoinMindsThe DAOUniswap
+Stablecoins	
+DaiDiemTetherUSD Coin
+Other currencies	
+FilecoinGNU TalerHashgraphNanoNEORippleStellar
+Related topics	
+AirdropBitLicenseBlockchain gameComplementary currencyCrypto-anarchismCryptocurrency bubbleDecentralized FinanceDigital currencyDouble-spendingHyperledgerInitial coin offeringInitial exchange offeringInitiative QList of cryptocurrenciesNon-fungible tokenToken moneyVirtual currency
